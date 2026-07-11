@@ -1,6 +1,6 @@
 const Sequelize = require('sequelize');
 
-const connectionString = process.env.DATABASE_URL || process.env.DB_URL || 'mysql://root:LpBWVVtxMdHFVrEQyBIFsvZuNpiNkhcO@tokaido.proxy.rlwy.net:59906/railway';
+const connectionString = process.env.DATABASE_URL || process.env.DB_URL || 'mysql://root:vgUgNGhZghpMVpHTKavCmbBMzeLfFuSq@tokaido.proxy.rlwy.net:39524/railway';
 
 const db = new Sequelize(connectionString, {
   dialect: 'mysql',
