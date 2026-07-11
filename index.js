@@ -40,14 +40,13 @@ async function startServer() {
 
     await db.sync({ alter: true });
     console.log('Database synchronized');
-
-    app.listen(PORT, () => {
-      console.log(`Server running on port ${PORT}`);
-    });
   } catch (error) {
-    console.error('Unable to start server:', error);
-    process.exit(1);
+    console.warn('Database unavailable during startup, continuing without DB sync:', error.message);
   }
+
+  app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+  });
 }
 
 startServer();
